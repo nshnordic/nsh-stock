@@ -2,7 +2,7 @@
 <NSHInventory>
   <Header>
     <VendorName>NSH NORDIC AS</VendorName>
-    <CreationDateTime>2026-12-18T07:00:48</CreationDateTime>
+    <CreationDateTime>2026-12-18T15:00:45</CreationDateTime>
     <VendorGLN>5790001088516</VendorGLN>
     <FeedType>FULL</FeedType>
     <NoOfLines>4094</NoOfLines>
@@ -270,7 +270,7 @@
   <Lines>
     <VendorProductID>4032922160322</VendorProductID>
     <ProductBarcode>100-751</ProductBarcode>
-    <Quantity>3</Quantity>
+    <Quantity>2</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -638,7 +638,7 @@
   <Lines>
     <VendorProductID>5705858014722</VendorProductID>
     <ProductBarcode>101-086</ProductBarcode>
-    <Quantity>2225</Quantity>
+    <Quantity>1975</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>1500</BackOrderQty>
     <BackOrderDate>2027-01-18</BackOrderDate>
@@ -1190,7 +1190,7 @@
   <Lines>
     <VendorProductID>5705858723839</VendorProductID>
     <ProductBarcode>101-257PC</ProductBarcode>
-    <Quantity>3162</Quantity>
+    <Quantity>2994</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>2310</BackOrderQty>
     <BackOrderDate>2027-05-07</BackOrderDate>
@@ -1424,7 +1424,7 @@
   <Lines>
     <VendorProductID>5705858019116</VendorProductID>
     <ProductBarcode>101-575</ProductBarcode>
-    <Quantity>515</Quantity>
+    <Quantity>365</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>300</BackOrderQty>
     <BackOrderDate>2027-01-28</BackOrderDate>
@@ -1712,9 +1712,9 @@
   <Lines>
     <VendorProductID>5711044436957</VendorProductID>
     <ProductBarcode>101-892</ProductBarcode>
-    <Quantity>367</Quantity>
+    <Quantity>406</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>283</BackOrderQty>
+    <BackOrderQty>244</BackOrderQty>
     <BackOrderDate>2027-02-11</BackOrderDate>
   </Lines>
   <Lines>
@@ -1874,7 +1874,7 @@
     <ProductBarcode>102-010</ProductBarcode>
     <Quantity>485</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>592</BackOrderQty>
+    <BackOrderQty>432</BackOrderQty>
     <BackOrderDate>2027-01-12</BackOrderDate>
   </Lines>
   <Lines>
@@ -1952,9 +1952,9 @@
   <Lines>
     <VendorProductID>5705858031187</VendorProductID>
     <ProductBarcode>102-051</ProductBarcode>
-    <Quantity>575</Quantity>
+    <Quantity>578</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>363</BackOrderQty>
+    <BackOrderQty>360</BackOrderQty>
     <BackOrderDate>2027-01-12</BackOrderDate>
   </Lines>
   <Lines>
@@ -2064,7 +2064,7 @@
   <Lines>
     <VendorProductID>5705858066455</VendorProductID>
     <ProductBarcode>102-091</ProductBarcode>
-    <Quantity>1218</Quantity>
+    <Quantity>1211</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>578</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
@@ -2128,9 +2128,9 @@
   <Lines>
     <VendorProductID>5705858028071</VendorProductID>
     <ProductBarcode>102-160</ProductBarcode>
-    <Quantity>55</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>1849</BackOrderQty>
+    <BackOrderQty>1800</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
   </Lines>
   <Lines>
@@ -2160,9 +2160,9 @@
   <Lines>
     <VendorProductID>5705858066479</VendorProductID>
     <ProductBarcode>102-169</ProductBarcode>
-    <Quantity>5</Quantity>
+    <Quantity>12</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>185</BackOrderQty>
+    <BackOrderQty>180</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
   </Lines>
   <Lines>
@@ -2192,7 +2192,7 @@
   <Lines>
     <VendorProductID>5705858018416</VendorProductID>
     <ProductBarcode>102-194</ProductBarcode>
-    <Quantity>7304</Quantity>
+    <Quantity>6304</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>12200</BackOrderQty>
     <BackOrderDate>2027-03-12</BackOrderDate>
@@ -2376,7 +2376,7 @@
   <Lines>
     <VendorProductID>5705858003597</VendorProductID>
     <ProductBarcode>103-125</ProductBarcode>
-    <Quantity>119</Quantity>
+    <Quantity>109</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2464,7 +2464,7 @@
   <Lines>
     <VendorProductID>5705858003788</VendorProductID>
     <ProductBarcode>103-184</ProductBarcode>
-    <Quantity>174</Quantity>
+    <Quantity>172</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2536,7 +2536,7 @@
   <Lines>
     <VendorProductID>4018653003626</VendorProductID>
     <ProductBarcode>103-201</ProductBarcode>
-    <Quantity>553</Quantity>
+    <Quantity>453</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2544,7 +2544,7 @@
   <Lines>
     <VendorProductID>9414884365833</VendorProductID>
     <ProductBarcode>103-210</ProductBarcode>
-    <Quantity>2652</Quantity>
+    <Quantity>2572</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2552,7 +2552,7 @@
   <Lines>
     <VendorProductID>9414884365826</VendorProductID>
     <ProductBarcode>103-212</ProductBarcode>
-    <Quantity>600</Quantity>
+    <Quantity>700</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2656,7 +2656,7 @@
   <Lines>
     <VendorProductID>9414731440539</VendorProductID>
     <ProductBarcode>104-136</ProductBarcode>
-    <Quantity>9896</Quantity>
+    <Quantity>9696</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -2680,7 +2680,7 @@
   <Lines>
     <VendorProductID>5038006020710</VendorProductID>
     <ProductBarcode>104-172</ProductBarcode>
-    <Quantity>4915</Quantity>
+    <Quantity>4115</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>22000</BackOrderQty>
     <BackOrderDate>2027-01-13</BackOrderDate>
@@ -3276,7 +3276,7 @@
   <Lines>
     <VendorProductID>5705858000619</VendorProductID>
     <ProductBarcode>106-101</ProductBarcode>
-    <Quantity>48</Quantity>
+    <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -3688,7 +3688,7 @@
   <Lines>
     <VendorProductID>5705858007519</VendorProductID>
     <ProductBarcode>106-287</ProductBarcode>
-    <Quantity>4030</Quantity>
+    <Quantity>4023</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -3704,7 +3704,7 @@
   <Lines>
     <VendorProductID>5705858007014</VendorProductID>
     <ProductBarcode>106-289</ProductBarcode>
-    <Quantity>12183</Quantity>
+    <Quantity>12113</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>5780</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
@@ -3856,7 +3856,7 @@
   <Lines>
     <VendorProductID>5705858038629</VendorProductID>
     <ProductBarcode>106-384</ProductBarcode>
-    <Quantity>416</Quantity>
+    <Quantity>412</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -4642,9 +4642,9 @@
   <Lines>
     <VendorProductID>5705858000183</VendorProductID>
     <ProductBarcode>106-880</ProductBarcode>
-    <Quantity>57</Quantity>
+    <Quantity>58</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>313</BackOrderQty>
+    <BackOrderQty>312</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
   </Lines>
   <Lines>
@@ -4666,7 +4666,7 @@
   <Lines>
     <VendorProductID>5705858027821</VendorProductID>
     <ProductBarcode>106-894</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>2340</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
@@ -4682,7 +4682,7 @@
   <Lines>
     <VendorProductID>5705858017495</VendorProductID>
     <ProductBarcode>106-896</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -5246,9 +5246,9 @@
   <Lines>
     <VendorProductID>5705858066998</VendorProductID>
     <ProductBarcode>111-334</ProductBarcode>
-    <Quantity>287</Quantity>
+    <Quantity>289</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>182</BackOrderQty>
+    <BackOrderQty>180</BackOrderQty>
     <BackOrderDate>2027-01-12</BackOrderDate>
   </Lines>
   <Lines>
@@ -5470,7 +5470,7 @@
   <Lines>
     <VendorProductID>5705858728087</VendorProductID>
     <ProductBarcode>111-426</ProductBarcode>
-    <Quantity>93</Quantity>
+    <Quantity>92</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -7022,7 +7022,7 @@
   <Lines>
     <VendorProductID>5705858061689</VendorProductID>
     <ProductBarcode>116-040</ProductBarcode>
-    <Quantity>132</Quantity>
+    <Quantity>130</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -7264,7 +7264,7 @@
     <ProductBarcode>116-087</ProductBarcode>
     <Quantity>38</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>94</BackOrderQty>
+    <BackOrderQty>92</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -7272,7 +7272,7 @@
     <ProductBarcode>116-088</ProductBarcode>
     <Quantity>19</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>25</BackOrderQty>
+    <BackOrderQty>24</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -7280,7 +7280,7 @@
     <ProductBarcode>116-089</ProductBarcode>
     <Quantity>10</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>12</BackOrderQty>
+    <BackOrderQty>11</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -7288,7 +7288,7 @@
     <ProductBarcode>116-090</ProductBarcode>
     <Quantity>76</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>56</BackOrderQty>
+    <BackOrderQty>54</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -8186,7 +8186,7 @@
     <ProductBarcode>207-044</ProductBarcode>
     <Quantity>48</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>58</BackOrderQty>
+    <BackOrderQty>40</BackOrderQty>
     <BackOrderDate>2027-03-29</BackOrderDate>
   </Lines>
   <Lines>
@@ -9658,7 +9658,7 @@
     <ProductBarcode>207-607</ProductBarcode>
     <Quantity>76</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>324</BackOrderQty>
+    <BackOrderQty>318</BackOrderQty>
     <BackOrderDate>2027-02-26</BackOrderDate>
   </Lines>
   <Lines>
@@ -10344,7 +10344,7 @@
   <Lines>
     <VendorProductID>8711355819644</VendorProductID>
     <ProductBarcode>208-030</ProductBarcode>
-    <Quantity>871</Quantity>
+    <Quantity>869</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -10672,7 +10672,7 @@
   <Lines>
     <VendorProductID>5905197455204</VendorProductID>
     <ProductBarcode>208-401</ProductBarcode>
-    <Quantity>1774</Quantity>
+    <Quantity>1764</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -10776,7 +10776,7 @@
   <Lines>
     <VendorProductID>0191942097385</VendorProductID>
     <ProductBarcode>208-610</ProductBarcode>
-    <Quantity>101</Quantity>
+    <Quantity>85</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -10848,7 +10848,7 @@
   <Lines>
     <VendorProductID>0191942097286</VendorProductID>
     <ProductBarcode>208-619</ProductBarcode>
-    <Quantity>99</Quantity>
+    <Quantity>35</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -11122,7 +11122,7 @@
     <ProductBarcode>208-667</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>1350</BackOrderQty>
+    <BackOrderQty>160</BackOrderQty>
     <BackOrderDate>2027-02-18</BackOrderDate>
   </Lines>
   <Lines>
@@ -11800,7 +11800,7 @@
   <Lines>
     <VendorProductID>5705858080345</VendorProductID>
     <ProductBarcode>210-903</ProductBarcode>
-    <Quantity>490</Quantity>
+    <Quantity>489</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -11848,7 +11848,7 @@
   <Lines>
     <VendorProductID>5705858054063</VendorProductID>
     <ProductBarcode>210-942</ProductBarcode>
-    <Quantity>197</Quantity>
+    <Quantity>196</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>126</BackOrderQty>
     <BackOrderDate>2027-01-29</BackOrderDate>
@@ -11872,7 +11872,7 @@
   <Lines>
     <VendorProductID>5705858056241</VendorProductID>
     <ProductBarcode>210-950</ProductBarcode>
-    <Quantity>895</Quantity>
+    <Quantity>894</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -11968,7 +11968,7 @@
   <Lines>
     <VendorProductID>5705858054384</VendorProductID>
     <ProductBarcode>211-305</ProductBarcode>
-    <Quantity>167</Quantity>
+    <Quantity>166</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -13088,7 +13088,7 @@
   <Lines>
     <VendorProductID>5705858055589</VendorProductID>
     <ProductBarcode>211-910</ProductBarcode>
-    <Quantity>25</Quantity>
+    <Quantity>24</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-03-05</BackOrderDate>
@@ -13144,7 +13144,7 @@
   <Lines>
     <VendorProductID>5705858713212</VendorProductID>
     <ProductBarcode>211-926</ProductBarcode>
-    <Quantity>7</Quantity>
+    <Quantity>5</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>200</BackOrderQty>
     <BackOrderDate>2027-03-05</BackOrderDate>
@@ -13296,7 +13296,7 @@
   <Lines>
     <VendorProductID>5705858708805</VendorProductID>
     <ProductBarcode>212-315</ProductBarcode>
-    <Quantity>320</Quantity>
+    <Quantity>314</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>144</BackOrderQty>
     <BackOrderDate>2027-02-26</BackOrderDate>
@@ -13880,7 +13880,7 @@
   <Lines>
     <VendorProductID>5705858086675</VendorProductID>
     <ProductBarcode>220-027</ProductBarcode>
-    <Quantity>708</Quantity>
+    <Quantity>720</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -13888,7 +13888,7 @@
   <Lines>
     <VendorProductID>5705858086682</VendorProductID>
     <ProductBarcode>220-028</ProductBarcode>
-    <Quantity>756</Quantity>
+    <Quantity>768</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -14444,7 +14444,7 @@
     <ProductBarcode>480-401</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>115</BackOrderQty>
+    <BackOrderQty>114</BackOrderQty>
     <BackOrderDate>2027-01-12</BackOrderDate>
   </Lines>
   <Lines>
@@ -14500,7 +14500,7 @@
   <Lines>
     <VendorProductID>5705858700045</VendorProductID>
     <ProductBarcode>505-199</ProductBarcode>
-    <Quantity>43</Quantity>
+    <Quantity>42</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>125</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -15354,7 +15354,7 @@
   <Lines>
     <VendorProductID>7290108137927</VendorProductID>
     <ProductBarcode>540-108</ProductBarcode>
-    <Quantity>22</Quantity>
+    <Quantity>20</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>32</BackOrderQty>
     <BackOrderDate>2027-02-26</BackOrderDate>
@@ -15362,7 +15362,7 @@
   <Lines>
     <VendorProductID>5705858707747</VendorProductID>
     <ProductBarcode>540-109</ProductBarcode>
-    <Quantity>11</Quantity>
+    <Quantity>10</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>16</BackOrderQty>
     <BackOrderDate>2027-02-26</BackOrderDate>
@@ -15370,7 +15370,7 @@
   <Lines>
     <VendorProductID>5705858707754</VendorProductID>
     <ProductBarcode>540-110</ProductBarcode>
-    <Quantity>7</Quantity>
+    <Quantity>6</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>11</BackOrderQty>
     <BackOrderDate>2027-02-26</BackOrderDate>
@@ -17756,7 +17756,7 @@
   <Lines>
     <VendorProductID>5705858702445</VendorProductID>
     <ProductBarcode>780-012</ProductBarcode>
-    <Quantity>561</Quantity>
+    <Quantity>560</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -17876,7 +17876,7 @@
   <Lines>
     <VendorProductID>5705858711775</VendorProductID>
     <ProductBarcode>780-056</ProductBarcode>
-    <Quantity>1379</Quantity>
+    <Quantity>1377</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -17996,7 +17996,7 @@
   <Lines>
     <VendorProductID>5705858719542</VendorProductID>
     <ProductBarcode>780-105</ProductBarcode>
-    <Quantity>222</Quantity>
+    <Quantity>221</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -18060,7 +18060,7 @@
   <Lines>
     <VendorProductID>5705858719627</VendorProductID>
     <ProductBarcode>780-135</ProductBarcode>
-    <Quantity>253</Quantity>
+    <Quantity>252</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -18324,7 +18324,7 @@
   <Lines>
     <VendorProductID>5705858719771</VendorProductID>
     <ProductBarcode>780-207</ProductBarcode>
-    <Quantity>102</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -18332,7 +18332,7 @@
   <Lines>
     <VendorProductID>5705858719788</VendorProductID>
     <ProductBarcode>780-213</ProductBarcode>
-    <Quantity>121</Quantity>
+    <Quantity>120</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -18580,7 +18580,7 @@
   <Lines>
     <VendorProductID>5705858084398</VendorProductID>
     <ProductBarcode>780-812</ProductBarcode>
-    <Quantity>190</Quantity>
+    <Quantity>189</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -18596,7 +18596,7 @@
   <Lines>
     <VendorProductID>5705858084411</VendorProductID>
     <ProductBarcode>780-814</ProductBarcode>
-    <Quantity>349</Quantity>
+    <Quantity>347</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -19386,7 +19386,7 @@
     <ProductBarcode>801-057PC</ProductBarcode>
     <Quantity>907</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>488</BackOrderQty>
+    <BackOrderQty>472</BackOrderQty>
     <BackOrderDate>2027-02-18</BackOrderDate>
   </Lines>
   <Lines>
@@ -20390,7 +20390,7 @@
   <Lines>
     <VendorProductID>5705858077772</VendorProductID>
     <ProductBarcode>802-411</ProductBarcode>
-    <Quantity>20703</Quantity>
+    <Quantity>24663</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>30800</BackOrderQty>
     <BackOrderDate>2027-04-02</BackOrderDate>
@@ -20588,7 +20588,7 @@
   <Lines>
     <VendorProductID>5705858709789</VendorProductID>
     <ProductBarcode>804-070C2B</ProductBarcode>
-    <Quantity>29</Quantity>
+    <Quantity>28</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -20596,7 +20596,7 @@
   <Lines>
     <VendorProductID>5705858709796</VendorProductID>
     <ProductBarcode>804-070C2G</ProductBarcode>
-    <Quantity>29</Quantity>
+    <Quantity>28</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -20612,7 +20612,7 @@
   <Lines>
     <VendorProductID>5705858725024</VendorProductID>
     <ProductBarcode>804-070S2BPC</ProductBarcode>
-    <Quantity>29</Quantity>
+    <Quantity>28</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -20752,7 +20752,7 @@
   <Lines>
     <VendorProductID>5705858710105</VendorProductID>
     <ProductBarcode>804-081C2B</ProductBarcode>
-    <Quantity>211</Quantity>
+    <Quantity>210</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>49</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -20760,17 +20760,17 @@
   <Lines>
     <VendorProductID>5705858710099</VendorProductID>
     <ProductBarcode>804-081C2G</ProductBarcode>
-    <Quantity>211</Quantity>
+    <Quantity>210</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>8</BackOrderQty>
+    <BackOrderQty>9</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858077345</VendorProductID>
     <ProductBarcode>804-081C2LG</ProductBarcode>
-    <Quantity>211</Quantity>
+    <Quantity>210</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>167</BackOrderQty>
+    <BackOrderQty>168</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
   </Lines>
   <Lines>
@@ -20784,7 +20784,7 @@
   <Lines>
     <VendorProductID>5705858710082</VendorProductID>
     <ProductBarcode>804-081S2B</ProductBarcode>
-    <Quantity>260</Quantity>
+    <Quantity>259</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -20920,7 +20920,7 @@
   <Lines>
     <VendorProductID>8714579046575</VendorProductID>
     <ProductBarcode>804-187</ProductBarcode>
-    <Quantity>211</Quantity>
+    <Quantity>210</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>594</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -20944,7 +20944,7 @@
   <Lines>
     <VendorProductID>5705858722283</VendorProductID>
     <ProductBarcode>804-252</ProductBarcode>
-    <Quantity>211</Quantity>
+    <Quantity>210</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>178</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -21920,7 +21920,7 @@
   <Lines>
     <VendorProductID>5705858080895</VendorProductID>
     <ProductBarcode>804-718</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -21928,15 +21928,15 @@
   <Lines>
     <VendorProductID>5705858080901</VendorProductID>
     <ProductBarcode>804-719</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>116</BackOrderQty>
+    <BackOrderQty>117</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858080918</VendorProductID>
     <ProductBarcode>804-720</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>162</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -21952,7 +21952,7 @@
   <Lines>
     <VendorProductID>5705858080932</VendorProductID>
     <ProductBarcode>804-722</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>162</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -21960,9 +21960,9 @@
   <Lines>
     <VendorProductID>5705858080949</VendorProductID>
     <ProductBarcode>804-723</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>95</BackOrderQty>
+    <BackOrderQty>96</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
@@ -21984,7 +21984,7 @@
   <Lines>
     <VendorProductID>8720701430112</VendorProductID>
     <ProductBarcode>805-036</ProductBarcode>
-    <Quantity>260</Quantity>
+    <Quantity>259</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -22088,7 +22088,7 @@
   <Lines>
     <VendorProductID>5705858077338</VendorProductID>
     <ProductBarcode>805-069</ProductBarcode>
-    <Quantity>607</Quantity>
+    <Quantity>606</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -22120,7 +22120,7 @@
   <Lines>
     <VendorProductID>8714579006753</VendorProductID>
     <ProductBarcode>805-093</ProductBarcode>
-    <Quantity>289</Quantity>
+    <Quantity>288</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>480</BackOrderQty>
     <BackOrderDate>2027-05-28</BackOrderDate>
@@ -22288,7 +22288,7 @@
   <Lines>
     <VendorProductID>8714579006548</VendorProductID>
     <ProductBarcode>805-156</ProductBarcode>
-    <Quantity>11</Quantity>
+    <Quantity>10</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>144</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -22328,7 +22328,7 @@
   <Lines>
     <VendorProductID>8714579005961</VendorProductID>
     <ProductBarcode>805-295</ProductBarcode>
-    <Quantity>860</Quantity>
+    <Quantity>859</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>2700</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -22680,7 +22680,7 @@
   <Lines>
     <VendorProductID>5705858704166</VendorProductID>
     <ProductBarcode>805-435</ProductBarcode>
-    <Quantity>134</Quantity>
+    <Quantity>133</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>256</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -22868,7 +22868,7 @@
   <Lines>
     <VendorProductID>5705858708478</VendorProductID>
     <ProductBarcode>805-464</ProductBarcode>
-    <Quantity>834</Quantity>
+    <Quantity>826</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>219</BackOrderQty>
     <BackOrderDate>2027-01-15</BackOrderDate>
@@ -22894,7 +22894,7 @@
   <Lines>
     <VendorProductID>5705858034867</VendorProductID>
     <ProductBarcode>805-467</ProductBarcode>
-    <Quantity>193</Quantity>
+    <Quantity>192</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>126</BackOrderQty>
     <BackOrderDate>2027-01-15</BackOrderDate>
@@ -22918,7 +22918,7 @@
   <Lines>
     <VendorProductID>5705858720524</VendorProductID>
     <ProductBarcode>805-470</ProductBarcode>
-    <Quantity>659</Quantity>
+    <Quantity>658</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>700</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -22976,7 +22976,7 @@
   <Lines>
     <VendorProductID>5705858034782</VendorProductID>
     <ProductBarcode>805-475</ProductBarcode>
-    <Quantity>1770</Quantity>
+    <Quantity>1766</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>1000</BackOrderQty>
     <BackOrderDate>2027-03-19</BackOrderDate>
@@ -23578,7 +23578,7 @@
   <Lines>
     <VendorProductID>8718868708045</VendorProductID>
     <ProductBarcode>805-604</ProductBarcode>
-    <Quantity>1</Quantity>
+    <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>38</BackOrderQty>
     <BackOrderDate>2027-01-29</BackOrderDate>
@@ -23658,7 +23658,7 @@
   <Lines>
     <VendorProductID>5705858709345</VendorProductID>
     <ProductBarcode>805-628</ProductBarcode>
-    <Quantity>260</Quantity>
+    <Quantity>259</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -23738,7 +23738,7 @@
   <Lines>
     <VendorProductID>5705858077505</VendorProductID>
     <ProductBarcode>805-648</ProductBarcode>
-    <Quantity>566</Quantity>
+    <Quantity>565</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -23858,7 +23858,7 @@
   <Lines>
     <VendorProductID>5705858057835</VendorProductID>
     <ProductBarcode>805-710</ProductBarcode>
-    <Quantity>197</Quantity>
+    <Quantity>196</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>126</BackOrderQty>
     <BackOrderDate>2027-01-29</BackOrderDate>
@@ -23866,7 +23866,7 @@
   <Lines>
     <VendorProductID>5705858069074</VendorProductID>
     <ProductBarcode>805-712</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23874,7 +23874,7 @@
   <Lines>
     <VendorProductID>5705858063911</VendorProductID>
     <ProductBarcode>805-715</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>162</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23882,15 +23882,15 @@
   <Lines>
     <VendorProductID>5705858063959</VendorProductID>
     <ProductBarcode>805-719</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>145</BackOrderQty>
+    <BackOrderQty>146</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858063829</VendorProductID>
     <ProductBarcode>805-720</ProductBarcode>
-    <Quantity>1257</Quantity>
+    <Quantity>1247</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>1620</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23898,7 +23898,7 @@
   <Lines>
     <VendorProductID>5705858063904</VendorProductID>
     <ProductBarcode>805-724</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>162</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23906,7 +23906,7 @@
   <Lines>
     <VendorProductID>5705858069005</VendorProductID>
     <ProductBarcode>805-725</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23914,7 +23914,7 @@
   <Lines>
     <VendorProductID>5705858069043</VendorProductID>
     <ProductBarcode>805-733</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23922,7 +23922,7 @@
   <Lines>
     <VendorProductID>5705858069050</VendorProductID>
     <ProductBarcode>805-734</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>135</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
@@ -23938,9 +23938,9 @@
   <Lines>
     <VendorProductID>5705858702667</VendorProductID>
     <ProductBarcode>805-736</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>116</BackOrderQty>
+    <BackOrderQty>117</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
@@ -23954,9 +23954,9 @@
   <Lines>
     <VendorProductID>5705858702742</VendorProductID>
     <ProductBarcode>805-744</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>116</BackOrderQty>
+    <BackOrderQty>117</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
@@ -23970,9 +23970,9 @@
   <Lines>
     <VendorProductID>5705858702766</VendorProductID>
     <ProductBarcode>805-746</ProductBarcode>
-    <Quantity>104</Quantity>
+    <Quantity>103</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>116</BackOrderQty>
+    <BackOrderQty>117</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
@@ -23994,9 +23994,9 @@
   <Lines>
     <VendorProductID>5705858700403</VendorProductID>
     <ProductBarcode>805-750</ProductBarcode>
-    <Quantity>125</Quantity>
+    <Quantity>124</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>145</BackOrderQty>
+    <BackOrderQty>146</BackOrderQty>
     <BackOrderDate>2027-02-23</BackOrderDate>
   </Lines>
   <Lines>
@@ -24074,7 +24074,7 @@
   <Lines>
     <VendorProductID>5705858712000</VendorProductID>
     <ProductBarcode>805-786</ProductBarcode>
-    <Quantity>863</Quantity>
+    <Quantity>864</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -24458,7 +24458,7 @@
   <Lines>
     <VendorProductID>5705858712932</VendorProductID>
     <ProductBarcode>805-881</ProductBarcode>
-    <Quantity>195</Quantity>
+    <Quantity>190</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>170</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
@@ -24466,7 +24466,7 @@
   <Lines>
     <VendorProductID>5705858712949</VendorProductID>
     <ProductBarcode>805-882</ProductBarcode>
-    <Quantity>195</Quantity>
+    <Quantity>190</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>170</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
@@ -24474,7 +24474,7 @@
   <Lines>
     <VendorProductID>5705858712956</VendorProductID>
     <ProductBarcode>805-883</ProductBarcode>
-    <Quantity>214</Quantity>
+    <Quantity>211</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>196</BackOrderQty>
     <BackOrderDate>2027-01-22</BackOrderDate>
@@ -24586,9 +24586,9 @@
   <Lines>
     <VendorProductID>5705858076683</VendorProductID>
     <ProductBarcode>805-909</ProductBarcode>
-    <Quantity>5</Quantity>
+    <Quantity>4</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>49</BackOrderQty>
+    <BackOrderQty>50</BackOrderQty>
     <BackOrderDate>2026-12-24</BackOrderDate>
   </Lines>
   <Lines>
@@ -24612,7 +24612,7 @@
     <ProductBarcode>805-915</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>68</BackOrderQty>
+    <BackOrderQty>67</BackOrderQty>
     <BackOrderDate>2026-12-24</BackOrderDate>
   </Lines>
   <Lines>
@@ -25226,7 +25226,7 @@
   <Lines>
     <VendorProductID>5705858080475</VendorProductID>
     <ProductBarcode>806-152</ProductBarcode>
-    <Quantity>978</Quantity>
+    <Quantity>1128</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>2776</BackOrderQty>
     <BackOrderDate>2027-03-26</BackOrderDate>
@@ -25762,7 +25762,7 @@
   <Lines>
     <VendorProductID>8719425451312</VendorProductID>
     <ProductBarcode>807-515</ProductBarcode>
-    <Quantity>34</Quantity>
+    <Quantity>33</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -26194,7 +26194,7 @@
   <Lines>
     <VendorProductID>3016200001089</VendorProductID>
     <ProductBarcode>808-016</ProductBarcode>
-    <Quantity>4</Quantity>
+    <Quantity>3</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -26298,7 +26298,7 @@
   <Lines>
     <VendorProductID>5705858086323</VendorProductID>
     <ProductBarcode>808-049</ProductBarcode>
-    <Quantity>8</Quantity>
+    <Quantity>7</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -26604,7 +26604,7 @@
   <Lines>
     <VendorProductID>5705858717920</VendorProductID>
     <ProductBarcode>809-032</ProductBarcode>
-    <Quantity>1144</Quantity>
+    <Quantity>1141</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -26644,7 +26644,7 @@
   <Lines>
     <VendorProductID>5705858718064</VendorProductID>
     <ProductBarcode>809-050</ProductBarcode>
-    <Quantity>26</Quantity>
+    <Quantity>25</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>112</BackOrderQty>
     <BackOrderDate>2027-01-29</BackOrderDate>
@@ -26652,7 +26652,7 @@
   <Lines>
     <VendorProductID>5705858718071</VendorProductID>
     <ProductBarcode>809-055</ProductBarcode>
-    <Quantity>98</Quantity>
+    <Quantity>97</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>64</BackOrderQty>
     <BackOrderDate>2027-01-29</BackOrderDate>
@@ -27174,7 +27174,7 @@
     <ProductBarcode>890-049</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>400</BackOrderQty>
+    <BackOrderQty>398</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -27190,7 +27190,7 @@
     <ProductBarcode>890-052</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>499</BackOrderQty>
+    <BackOrderQty>500</BackOrderQty>
     <BackOrderDate>2027-02-05</BackOrderDate>
   </Lines>
   <Lines>
@@ -27318,7 +27318,7 @@
   <Lines>
     <VendorProductID>5705858708591</VendorProductID>
     <ProductBarcode>899-991</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -27326,15 +27326,15 @@
   <Lines>
     <VendorProductID>5705858708584</VendorProductID>
     <ProductBarcode>899-995</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>1684</BackOrderQty>
+    <BackOrderQty>1709</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858058948</VendorProductID>
     <ProductBarcode>900-000</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -27342,7 +27342,7 @@
   <Lines>
     <VendorProductID>5705858058955</VendorProductID>
     <ProductBarcode>900-001</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -27350,7 +27350,7 @@
   <Lines>
     <VendorProductID>5705858058962</VendorProductID>
     <ProductBarcode>900-002</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -27358,7 +27358,7 @@
   <Lines>
     <VendorProductID>5705858058979</VendorProductID>
     <ProductBarcode>900-003</ProductBarcode>
-    <Quantity>210</Quantity>
+    <Quantity>203</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>60</BackOrderQty>
     <BackOrderDate>2027-01-14</BackOrderDate>
@@ -27504,41 +27504,41 @@
   <Lines>
     <VendorProductID>5705858061092</VendorProductID>
     <ProductBarcode>900-020</ProductBarcode>
-    <Quantity>91</Quantity>
+    <Quantity>101</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>71</BackOrderQty>
+    <BackOrderQty>61</BackOrderQty>
     <BackOrderDate>2027-02-11</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858069203</VendorProductID>
     <ProductBarcode>900-030</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>1441</BackOrderQty>
+    <BackOrderQty>1466</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858069210</VendorProductID>
     <ProductBarcode>900-031</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>535</BackOrderQty>
+    <BackOrderQty>560</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858069227</VendorProductID>
     <ProductBarcode>900-032</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>233</BackOrderQty>
+    <BackOrderQty>258</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858069234</VendorProductID>
     <ProductBarcode>900-033</ProductBarcode>
-    <Quantity>370</Quantity>
+    <Quantity>345</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>82</BackOrderQty>
+    <BackOrderQty>107</BackOrderQty>
     <BackOrderDate>2027-02-19</BackOrderDate>
   </Lines>
   <Lines>
@@ -29348,7 +29348,7 @@
   <Lines>
     <VendorProductID>5705858713465</VendorProductID>
     <ProductBarcode>R780025-1</ProductBarcode>
-    <Quantity>17</Quantity>
+    <Quantity>16</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -32676,7 +32676,7 @@
   <Lines>
     <VendorProductID>5705858708140</VendorProductID>
     <ProductBarcode>W036</ProductBarcode>
-    <Quantity>122</Quantity>
+    <Quantity>121</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -32774,13 +32774,13 @@
     <ProductBarcode>W220</ProductBarcode>
     <Quantity>0</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
-    <BackOrderQty>1197</BackOrderQty>
+    <BackOrderQty>1199</BackOrderQty>
     <BackOrderDate>2027-04-09</BackOrderDate>
   </Lines>
   <Lines>
     <VendorProductID>5705858718460</VendorProductID>
     <ProductBarcode>W225</ProductBarcode>
-    <Quantity>378</Quantity>
+    <Quantity>377</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -32804,7 +32804,7 @@
   <Lines>
     <VendorProductID>5705858729138</VendorProductID>
     <ProductBarcode>W815</ProductBarcode>
-    <Quantity>491</Quantity>
+    <Quantity>490</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty />
     <BackOrderDate />
@@ -32828,7 +32828,7 @@
   <Lines>
     <VendorProductID>5705858722498</VendorProductID>
     <ProductBarcode>W850</ProductBarcode>
-    <Quantity>265</Quantity>
+    <Quantity>264</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>600</BackOrderQty>
     <BackOrderDate>2027-04-09</BackOrderDate>
@@ -32892,7 +32892,7 @@
   <Lines>
     <VendorProductID>5704452002005</VendorProductID>
     <ProductBarcode>WA200</ProductBarcode>
-    <Quantity>585</Quantity>
+    <Quantity>515</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>2000</BackOrderQty>
     <BackOrderDate>2027-03-12</BackOrderDate>
@@ -32948,7 +32948,7 @@
   <Lines>
     <VendorProductID>5705858062891</VendorProductID>
     <ProductBarcode>WA910</ProductBarcode>
-    <Quantity>260</Quantity>
+    <Quantity>259</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>501</BackOrderQty>
     <BackOrderDate>2027-04-23</BackOrderDate>
@@ -32956,7 +32956,7 @@
   <Lines>
     <VendorProductID>5705858062907</VendorProductID>
     <ProductBarcode>WA912</ProductBarcode>
-    <Quantity>93</Quantity>
+    <Quantity>92</Quantity>
     <DateCountedOn>2026-12-18</DateCountedOn>
     <BackOrderQty>200</BackOrderQty>
     <BackOrderDate>2027-04-23</BackOrderDate>
